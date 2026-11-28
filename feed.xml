@@ -5,7 +5,7 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:42:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:23:01 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>„Und ob wir Lust haben!“</title>
@@ -26,14 +26,6 @@ Musik/Konzert: listen to your locals | Dark Edition mit CREST, Splittersicht &am
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/7/2026-11-28_Katakombenfest_mitBands-f171a66d.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/7/2026-11-28_Katakombenfest_mitBands-f171a66d.jpg" medium="image" type="image/jpeg" />
       <pubDate>Sat, 28 Nov 2026 19:30:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>PRIMA FACIE</title>
-      <link>https://www.zimmertheater-tuebingen.de/event/prima-facie-st-ckeinf-hrung-19-30-uhr-2589473</link>
-      <guid>https://www.zimmertheater-tuebingen.de/event/prima-facie-st-ckeinf-hrung-19-30-uhr-2589473</guid>
-      <description>Sa, 28.11.2026 | 20:00 · Zimmertheater Tübingen · Zimmertheater
-Auch am Fr 04.12., So 10.01.</description>
-      <pubDate>Sat, 28 Nov 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>WeDub</title>
@@ -232,7 +224,7 @@ Musik/Konzert, Rock • Blues • Fusion: Best Of Tour 2026 – Nach über einem
       <link>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</link>
       <guid>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</guid>
       <description>Do, 03.12.2026 | 20:00 · Zimmertheater im Löwen Tübingen · Zimmertheater
-Auch am Fr 11.12., Fr 18.12., Do 31.12., Sa 09.01., Do 21.01. … (8 Termine)</description>
+Auch am Fr 11.12., Fr 18.12., Do 31.12., Sa 09.01., Do 21.01. … (9 Termine)</description>
       <pubDate>Thu, 03 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
@@ -261,6 +253,14 @@ Get cozy with a good book for some quiet reading with fellow book lovers! Schalt
 „In Wort und Klang gefasste Träume“ von und mit Wolfgang Pusch Von Bob Dylan bis zu eigenen Liedern mit deutschen Texten, von Gedichten à la Eugen Roth bis zur Vertonung von Texten anderer Autoren (z.B. J.Ringelnatz, W.Borchert) oder mit Liedern entlang seiner eigenen Biografie, so vielschichtig …</description>
       <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/10/Pusch-scaled-e1792342523435.jpeg" type="image/jpeg" length="0" />
       <media:content url="https://club-voltaire.net/wp-content/uploads/2026/10/Pusch-scaled-e1792342523435.jpeg" medium="image" type="image/jpeg" />
+      <pubDate>Fri, 04 Dec 2026 20:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>PRIMA FACIE</title>
+      <link>https://www.zimmertheater-tuebingen.de/event/prima-facie-st-ckeinf-hrung-19-30-uhr-2589473</link>
+      <guid>https://www.zimmertheater-tuebingen.de/event/prima-facie-st-ckeinf-hrung-19-30-uhr-2589473</guid>
+      <description>Fr, 04.12.2026 | 20:00 · Zimmertheater Tübingen · Zimmertheater
+Auch am So 10.01.</description>
       <pubDate>Fri, 04 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
