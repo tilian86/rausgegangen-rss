@@ -5,34 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:38:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:40:57 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Schokoladenfestival chocolART</title>
-      <link>https://www.tuebingen.de/108/488.html</link>
-      <guid>https://www.tuebingen.de/108/488.html</guid>
-      <description>So, 06.12.2026 · Tübingen · Stadt Tübingen
-Mehrtägig</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Jenseits der Vitrine: Führung durch das Museum WeltKulturen</title>
-      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/jenseits-der-vitrine-fuehrung-durch-das-museum-weltkulturen-3/</link>
-      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/jenseits-der-vitrine-fuehrung-durch-das-museum-weltkulturen-3/</guid>
-      <description>So, 06.12.2026 | 14:00 · MUT, Schloss Hohentübingen, Burgsteige 11 · Uni Tübingen
-Jeden ersten Sonntag im Monat um 14 Uhr Was bedeutet es, Objekten zu begegnen, die ihrem kulturellen Umfeld entrissen wurden und Spuren kolonialer Gewalt in sich tragen? Die Ausstellung „Jenseits der Vitrine“ im Tübinger Museum WeltKulturen lädt dazu ein, über die Glasvitrinen hinauszublicken. Denn </description>
-      <pubDate>Sun, 06 Dec 2026 14:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Zirkus Zambaioni &amp; Friends</title>
-      <link>https://sudhaus-tuebingen.de/programm/details/zirkus-zambaioni-friends-2.html</link>
-      <guid>https://sudhaus-tuebingen.de/programm/details/zirkus-zambaioni-friends-2.html</guid>
-      <description>So, 06.12.2026 | 17:00 (Einlass) · Sudhaus Tübingen · Sudhaus Saal · Sudhaus
-Theater/Kleinkunst, Zirkus: Weihnachtsgala 2026 – Zirkus Zambaioni &amp; Friends laden zur Benefizgala ein und verzaubern ihr Publikum mit dynamischer Artistik, feinem Humor und kreativen Ideen. In diesem Jahr finden erstmals zwei Vorstellungen an einem Tag statt. Junge …</description>
-      <enclosure url="https://sudhaus-tuebingen.de/assets/images/d/2026_12_06_HF_ZambaioniGala-6277ee27.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://sudhaus-tuebingen.de/assets/images/d/2026_12_06_HF_ZambaioniGala-6277ee27.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Sun, 06 Dec 2026 17:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>Kolonialvergangenheit, Restitution und politische Implikationen</title>
       <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/kolonialvergangenheit-restitution-und-politische-implikationen/</link>
@@ -133,7 +107,7 @@ Am Jahresende soll es wie in den vergangenen Jahren einen antifaschistischen Jah
       <title>Cobario</title>
       <link>https://sudhaus-tuebingen.de/programm/details/cobario-3.html</link>
       <guid>https://sudhaus-tuebingen.de/programm/details/cobario-3.html</guid>
-      <description>Do, 10.12.2026 | 19:00 (Einlass) · Sudhaus Tübingen · Sudhaus Saal · Sudhaus
+      <description>Do, 10.12.2026 | 19:00 (Einlass) · Sudhaus Tübingen · Sudhaus Peripherie Werkstatt · Sudhaus
 Musik/Konzert, Folk • Jazz • Bossa Nova •Country: "Wiener Weihnacht" – Weihnachten naht und mit ihr die Adventszeit: Schneeflocken tanzen durch die Straßen, die Stadt erstrahlt in festlichem Glanz und der Duft von Punsch und Lebkuchen liegt in der Luft. Es ist die Zeit für besondere …</description>
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/9/2026_12_10_HF_Cobario-f21a359f.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/9/2026_12_10_HF_Cobario-f21a359f.jpg" medium="image" type="image/jpeg" />
@@ -154,6 +128,14 @@ Auch am Sa 12.12., Sa 19.12., Di 29.12., Mi 30.12., Fr 08.01. … (13 Termine)</
       <description>Fr, 11.12.2026 bis So, 13.12. · Tübingen · Stadt Tübingen
 Mehrtägig</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Friendship in Classical Chinese and Ancient Greek &amp; Roman Philosophy</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/friendship-in-classical-chinese-and-ancient-greek-roman-philosophy/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/friendship-in-classical-chinese-and-ancient-greek-roman-philosophy/</guid>
+      <description>Fr, 11.12.2026 | 09:30 · College of Fellows, Rümelinstr. 27 (Villa Köstlin) · Uni Tübingen
+Organized by Dr Guy Schuh (Intercultural Studies Fellow, College of Fellows, Tübingen University) Workshop abstract: Both the Ancient Greek and Roman and Classical Chinese philosophical traditions stand out for the importance they assigned to friendship for living a good life. This conference seeks </description>
+      <pubDate>Fri, 11 Dec 2026 09:30:00 +0100</pubDate>
     </item>
     <item>
       <title>PanneBierhorst</title>
