@@ -5,16 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:39:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:38:14 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Recht als Grundlage für sozialen Frieden</title>
-      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/recht-als-grundlage-fuer-sozialen-frieden/</link>
-      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/recht-als-grundlage-fuer-sozialen-frieden/</guid>
-      <description>Mi, 09.12.2026 | 10:15 · Schloss Hohentübingen, Burgsteige 11, Aufgang Uhrenturm, Raum 136 · Uni Tübingen
-Prof. Dr. Wiebke Meinhold, Universität Tübingen – Wissenschaft fragt danach, wie Dinge wirklich sind. Diese Frage beschäftigt Menschen nicht erst seit der Neuzeit, sondern nachweislich so lang wie menschliches Denken überliefert ist, d.h. seit Erfindung der Schrift um 3200 v. Chr. Im Zentrum steht d</description>
-      <pubDate>Wed, 09 Dec 2026 10:15:00 +0100</pubDate>
-    </item>
     <item>
       <title>The End of Ancient Civilisation? Arab East and Germanic West Compared</title>
       <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/the-end-of-ancient-civilisation-arab-east-and-germanic-west-compared/</link>
@@ -154,7 +146,7 @@ Auch am Fr 18.12., Do 31.12., Sa 09.01., Do 21.01., Fr 22.01. … (9 Termine)</d
       <link>https://www.epplehaus.de/event/metalnight-22/</link>
       <guid>https://www.epplehaus.de/event/metalnight-22/</guid>
       <description>Fr, 11.12.2026 | 20:30 · Epplehaus · Epplehaus
-Google Kalender</description>
+Am 11. Dezember hauen wir nochmal richtig ordentlich in die Saiten! Die Legenden von @hate_squad_thrash machen halt und mit @endlevel__official und @hedvigband ist das Trio Infernale komplett für den finalen Abriss! FR 11.12.26 | Epplehaus Tübingen| Eintritt 12+€</description>
       <enclosure url="https://www.epplehaus.de/wp-content/uploads/2026/08/metalnight_small.jpg" type="image/jpeg" length="0" />
       <media:content url="https://www.epplehaus.de/wp-content/uploads/2026/08/metalnight_small.jpg" medium="image" type="image/jpeg" />
       <pubDate>Fri, 11 Dec 2026 20:30:00 +0100</pubDate>
@@ -243,6 +235,14 @@ Monthly hybrid book discussion with Jessica Strain Calling all book lovers! You 
       <pubDate>Tue, 15 Dec 2026 18:15:00 +0100</pubDate>
     </item>
     <item>
+      <title>Sicher, resilient und nachhaltig? Wie Wissenschaft „Zukunft“ herstellt</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/sicher-resilient-und-nachhaltig-wie-wissenschaft-zukunft-herstellt/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/sicher-resilient-und-nachhaltig-wie-wissenschaft-zukunft-herstellt/</guid>
+      <description>Di, 15.12.2026 | 18:15 · Hörsaal 21, Kupferbau, Hölderlinstr. 5 · Uni Tübingen · Studium Generale
+Dr. Marco Krüger, Internationales Zentrum für Ethik in den Wissenschaften (IZEW), Universität Tübingen</description>
+      <pubDate>Tue, 15 Dec 2026 18:15:00 +0100</pubDate>
+    </item>
+    <item>
       <title>next://exit_open</title>
       <link>https://club-voltaire.net/v/next-exit_open-2</link>
       <guid>https://club-voltaire.net/v/next-exit_open-2</guid>
@@ -324,8 +324,7 @@ Conversation group with d.a.i. teacher Scott Stelle Every fourth Friday of the m
       <title>WE DUB Live Special ft. The Ammonites</title>
       <link>https://www.epplehaus.de/event/we-dub-live-special-ft-the-ammonites/</link>
       <guid>https://www.epplehaus.de/event/we-dub-live-special-ft-the-ammonites/</guid>
-      <description>Fr, 18.12.2026 | 20:00 · Epplehaus · Epplehaus
-Google Kalender</description>
+      <description>Fr, 18.12.2026 | 20:00 · Epplehaus · Epplehaus</description>
       <pubDate>Fri, 18 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
