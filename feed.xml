@@ -5,32 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:48:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:39:28 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Verleihung der Alfred Müller-Armack Verdienstmedaille</title>
-      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/verleihung-der-alfred-mueller-armack-verdienstmedaille/</link>
-      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/verleihung-der-alfred-mueller-armack-verdienstmedaille/</guid>
-      <description>Di, 08.12.2026 | 18:00 · Weltethos-Institut, Hintere Grabenstraße 26 · Uni Tübingen
-Die Aktionsgemeinschaft Soziale Marktwirtschaft e.V. hat im Verbund mit dem Weltethos-Institut die große Ehre, am Dienstag, 8. Dezember 2026 die Alfred Müller-Armack Verdienstmedaille an die Freiburger Theologin Prof. Dr. Ursula Nothelle-Wildfeuer sowie an Prof. Dr. Georg Cremer, den Leiter der von </description>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Der Wert der Wissenschaften im Zeitalter von KI</title>
-      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/der-wert-der-wissenschaften-im-zeitalter-von-ki/</link>
-      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/der-wert-der-wissenschaften-im-zeitalter-von-ki/</guid>
-      <description>Di, 08.12.2026 | 18:15 · Hörsaal 21, Kupferbau, Hölderlinstr. 5 · Uni Tübingen · Studium Generale
-Dr. Jaqueline Bellon, Internationales Zentrum für Ethik in den Wissenschaften (IZEW), Universität Tübingen</description>
-      <pubDate>Tue, 08 Dec 2026 18:15:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Katholiken und Katholikinnen im Nationalsozialismus. Mit Seitenblicken auf Faschismus und Kirche(n) im 20. Jahrhundert</title>
-      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/katholiken-und-katholikinnen-im-nationalsozialismus-mit-seitenblicken-auf-faschismus-und-kirchen-im-20-jahrhundert/</link>
-      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/katholiken-und-katholikinnen-im-nationalsozialismus-mit-seitenblicken-auf-faschismus-und-kirchen-im-20-jahrhundert/</guid>
-      <description>Di, 08.12.2026 | 18:15 · Hörsaal 25, Kupferbau, Hölderlinstr. 5, und Aufzeichnung · Uni Tübingen · Studium Generale
-Prof. Dr. Andreas Holzem, Kath.-Theol. Fakultät, Universität Tübingen</description>
-      <pubDate>Tue, 08 Dec 2026 18:15:00 +0100</pubDate>
-    </item>
     <item>
       <title>Recht als Grundlage für sozialen Frieden</title>
       <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/recht-als-grundlage-fuer-sozialen-frieden/</link>
@@ -74,6 +50,16 @@ Auch am Mi 06.01., Mi 03.02. – Unsere Session-Band mit Conny Schwarz(b), Joach
       <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/10/Jam-Session2-www.jpg" type="image/jpeg" length="0" />
       <media:content url="https://club-voltaire.net/wp-content/uploads/2026/10/Jam-Session2-www.jpg" medium="image" type="image/jpeg" />
       <pubDate>Wed, 09 Dec 2026 20:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Winterausstellung mit Max Grimm</title>
+      <link>https://www.kulturnetz-tuebingen.de/event/winterausstellung-mit-max-grimm/</link>
+      <guid>https://www.kulturnetz-tuebingen.de/event/winterausstellung-mit-max-grimm/</guid>
+      <description>Do, 10.12.2026 | 17:00 · Art 28 Galerie · Kulturnetz Tübingen
+Wir laden Sie herzlich zur Vernissage der Ausstellung von Max Grimm ein: am Donnerstag, den 10. Dezember 2026, ab 17 Uhr in der Galerie art28 in Tübingen. Max Grimm (Jahrgang 1986) hat eine eigene, farbenfrohe Bildwelt geschaffen. Seine Fische werden zu Anglern, fangen den Mond oder schauen …</description>
+      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/Plakat-A31.png" type="image/png" length="0" />
+      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/Plakat-A31.png" medium="image" type="image/png" />
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Klimaanpassung und Hitzeschutz für Stadt und Universität Tübingen</title>
@@ -126,6 +112,14 @@ Mehrtägig</description>
       <description>Fr, 11.12.2026 | 09:30 · College of Fellows, Rümelinstr. 27 (Villa Köstlin) · Uni Tübingen
 Organized by Dr Guy Schuh (Intercultural Studies Fellow, College of Fellows, Tübingen University) Workshop abstract: Both the Ancient Greek and Roman and Classical Chinese philosophical traditions stand out for the importance they assigned to friendship for living a good life. This conference seeks </description>
       <pubDate>Fri, 11 Dec 2026 09:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Selbstbestimmt, gut und sicher gebären? Möglichkeiten und Widersprüche der Rechtsmobilisierung für eine andere Geburtshilfe</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/selbstbestimmt-gut-und-sicher-gebaeren-moeglichkeiten-und-widersprueche-der-rechtsmobilisierung-fuer-eine-andere-geburtshilfe/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/selbstbestimmt-gut-und-sicher-gebaeren-moeglichkeiten-und-widersprueche-der-rechtsmobilisierung-fuer-eine-andere-geburtshilfe/</guid>
+      <description>Fr, 11.12.2026 | 17:00 · Lothar-Meyer-Bau, Raum 301, Wilhelmstr. 56 · Uni Tübingen
+Michèle Kretschel-Kratz – Ausgehend von eigenen ethnografischen Forschungen (DFG-Forschungsgruppe „Recht – Geschlecht – Kollektivität“ 2021-2024) untersucht der Vortrag aktuelle Rechtsmobilisierungen in der deutschen Geburtshilfe: die rechtliche Anerkennung geburtshilflicher Gewalt, sozialrechtliche</description>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 +0100</pubDate>
     </item>
     <item>
       <title>PanneBierhorst</title>
@@ -203,6 +197,14 @@ ELISA ist ein Projekt um die Cellistin und Sängerin Elisa Herbig. In den Kompos
       <pubDate>Sun, 13 Dec 2026 18:00:00 +0100</pubDate>
     </item>
     <item>
+      <title>Forgotten Histories: Tracing the lives and postmortem treatment of infants in anatomical collections, a case study</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/forgotten-histories-tracing-the-lives-and-postmortem-treatment-of-infants-in-anatomical-collections-a-case-study-1/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/forgotten-histories-tracing-the-lives-and-postmortem-treatment-of-infants-in-anatomical-collections-a-case-study-1/</guid>
+      <description>Mo, 14.12.2026 | 18:15 · Hörsaal 21, Kupferbau, Hölderlinstr. 5 · Uni Tübingen · Studium Generale
+Dr. Sian Halcrow, Department of Archaeology, Durham University – Zoom-Link: https://zoom.us/j/95977375594?pwd=EU3V0mmBCvMBHxaHo7vLzxTkxxuaYJ.1 Vortrag auf Englisch</description>
+      <pubDate>Mon, 14 Dec 2026 18:15:00 +0100</pubDate>
+    </item>
+    <item>
       <title>LP – Listening Pleasures</title>
       <link>https://club-voltaire.net/v/lp-listening-pleasures-33</link>
       <guid>https://club-voltaire.net/v/lp-listening-pleasures-33</guid>
@@ -210,6 +212,14 @@ ELISA ist ein Projekt um die Cellistin und Sängerin Elisa Herbig. In den Kompos
 Auch am Mo 11.01. – Im Zeitalter von Playlisten, Shuffle-Funktion und Spotify schalten wir einen Gang zurück und den Plattenspieler ein. Bei „ Listening Pleasures “ geht es ganz ums Hören: ein Album – eine LP – in voller Länge, komplett am Stück und ohne (Werbe-)Unterbrechung. Denn nur so kann ein Album seine magische …</description>
       <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/10/R-1504939-1224679219.jpg" type="image/jpeg" length="0" />
       <media:content url="https://club-voltaire.net/wp-content/uploads/2026/10/R-1504939-1224679219.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Camerata Bohemica Prag - Weihnachtskonzert</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/camerata-bohemica-prag-weihnachtskonzert/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/camerata-bohemica-prag-weihnachtskonzert/</guid>
+      <description>Mo, 14.12.2026 | 20:00 · Festsaal, Neue Aula, Geschwister-Scholl-Platz · Uni Tübingen
+Die Camerata Bohemica Prag konzertiert krankheitsbedingt anstelle des ursprünglich angekündigten Tübinger Kammerorchesters. Claude Villaret – Leitung Peter Weimar – Violine Jeanne Christée – Violine Programm: Bach „Zion hört die Wächter singen“ aus der Kantate BWV 140 Bach Violinkonzert E-Dur …</description>
       <pubDate>Mon, 14 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
@@ -337,6 +347,16 @@ Auch am Mo 25.01., Di 23.02. – Musik/Konzert, Offenes Singen: Singen für alle
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/6/HF_VolleKehle-71b06a84.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/6/HF_VolleKehle-71b06a84.jpg" medium="image" type="image/jpeg" />
       <pubDate>Tue, 22 Dec 2026 19:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Jazzclub XMAS Special</title>
+      <link>https://club-voltaire.net/v/jazzclub-xmas-special</link>
+      <guid>https://club-voltaire.net/v/jazzclub-xmas-special</guid>
+      <description>Mi, 23.12.2026 | 20:30 · Jazzclub im Club Voltaire · Club Voltaire
+Alle Jahre wieder … treffen sich Musiker aus dem Jazzclub am letzten Mittwoch vor Weihnachten zum fröhlichen Jammen, um sich und ihren Gästen die Zeit bis zum Christkindl unterhaltsam zu verkürzen und den Abschluss einer tollen Konzertsaison zu feiern. Wer alles dabei ist? Überraschung! Mehr wird …</description>
+      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/10/Chrim-New-Year_-scaled.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/10/Chrim-New-Year_-scaled.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Wed, 23 Dec 2026 20:30:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
