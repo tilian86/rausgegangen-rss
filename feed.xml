@@ -5,16 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:04:05 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Wirtschaft und Preisstabilität; Diplomatie und Friedensschluss</title>
-      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/wirtschaft-und-preisstabilitaet-diplomatie-und-friedensschluss/</link>
-      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/wirtschaft-und-preisstabilitaet-diplomatie-und-friedensschluss/</guid>
-      <description>Mi, 16.12.2026 | 10:15 · Schloss Hohentübingen, Burgsteige 11, Aufgang Uhrenturm, Raum 136 · Uni Tübingen
-Prof. Dr. Wiebke Meinhold, Universität Tübingen – Wissenschaft fragt danach, wie Dinge wirklich sind. Diese Frage beschäftigt Menschen nicht erst seit der Neuzeit, sondern nachweislich so lang wie menschliches Denken überliefert ist, d.h. seit Erfindung der Schrift um 3200 v. Chr. Im Zentrum steht d</description>
-      <pubDate>Wed, 16 Dec 2026 10:15:00 +0100</pubDate>
-    </item>
     <item>
       <title>Selbsterfüllung und epistemische Spiele</title>
       <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/selbsterfuellung-und-epistemische-spiele/</link>
@@ -30,6 +22,14 @@ Prof. Dr. Wolfgang Freitag, Univ. Mannheim</description>
       <description>Mi, 16.12.2026 | 18:15 · Hörsaal 25, Kupferbau, Hölderlinstr. 5 · Uni Tübingen · Studium Generale
 Anastasiia Sergeeva, Tübingen</description>
       <pubDate>Wed, 16 Dec 2026 18:15:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Künstliche Intelligenz und menschliche Expertise</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/kuenstliche-intelligenz-und-menschliche-expertise/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/kuenstliche-intelligenz-und-menschliche-expertise/</guid>
+      <description>Mi, 16.12.2026 | 19:00 · Alte Aula, Münzgasse 30 · Uni Tübingen
+Prof. Dr. Ute Schmid, Otto-Friedrich-Universität Bamberg, Lehrstuhl für Kognitive Systeme – Wie lässt sich Künstliche Intelligenz so einsetzen, dass sie uns sinnvoll unterstützt, ohne dass menschliche Kontrolle und Fähigkeiten verloren gehen? In ihrem Vortrag zeigt Prof. Dr. Ute Schmid (Universität </description>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Latino Stammtisch</title>
