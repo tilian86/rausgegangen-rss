@@ -5,7 +5,7 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:19:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:18:42 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Study Group: The Making of a Quagmire</title>
@@ -35,14 +35,6 @@ WE DUB Live Special ft. The Ammonites (CH) Am 18.12. zum ersten mal in DE, live 
 Am 6. November hat er das große Jahrefinale des Songslam Tübingen gewonnen. Nun kommt er zurück in den Club Voltaire für sein Siegerkonzert. Sein Name ist Andy und er ist IN VOLO. In volo bedeutet „im Flug“ – und ist für ihn längst mehr als ein Künstlername. Als Liedermacher aus Graubünden ist er …</description>
       <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/11/IN-VOLO-Pressefoto-03-scaled.jpg" type="image/jpeg" length="0" />
       <media:content url="https://club-voltaire.net/wp-content/uploads/2026/11/IN-VOLO-Pressefoto-03-scaled.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Fri, 18 Dec 2026 20:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Heisenberg</title>
-      <link>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</link>
-      <guid>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</guid>
-      <description>Fr, 18.12.2026 | 20:00 · Zimmertheater im Löwen Tübingen · Zimmertheater
-Auch am Do 31.12., Sa 09.01., Do 21.01., Fr 22.01., Do 25.02. … (8 Termine)</description>
       <pubDate>Fri, 18 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
@@ -190,6 +182,14 @@ Wie jedes Jahr lädt das Ensemble Transcendent zu seinen traditionellen Kammermu
       <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2022/08/white.jpg" type="image/jpeg" length="0" />
       <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2022/08/white.jpg" medium="image" type="image/jpeg" />
       <pubDate>Wed, 30 Dec 2026 17:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Heisenberg</title>
+      <link>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</link>
+      <guid>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</guid>
+      <description>Do, 31.12.2026 | 18:00 · Zimmertheater im Löwen Tübingen · Zimmertheater
+Auch am Sa 09.01., Do 21.01., Fr 22.01., Do 25.02., Fr 26.02. … (8 Termine)</description>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
