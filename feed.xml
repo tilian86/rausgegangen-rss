@@ -5,7 +5,7 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:52:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:30:15 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Strange Kind Of Women</title>
@@ -16,14 +16,6 @@ Musik/Konzert, HardRock: European Female Purple - Tour 2026 – Als ROCK-KLASSIK
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/b/2026_12_19_HF_SKOW-385f7069.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/b/2026_12_19_HF_SKOW-385f7069.jpg" medium="image" type="image/jpeg" />
       <pubDate>Sat, 19 Dec 2026 19:30:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Gift. Eine Ehegeschichte</title>
-      <link>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</link>
-      <guid>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</guid>
-      <description>Sa, 19.12.2026 | 20:00 · Zimmertheater Tübingen · Zimmertheater
-Auch am Di 29.12., Mi 30.12., Fr 08.01., Sa 16.01., Sa 23.01. … (11 Termine)</description>
-      <pubDate>Sat, 19 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Die Soli-Tanznacht</title>
@@ -152,6 +144,14 @@ Musik/Konzert, Disco, Funk &amp; Rock: präsentiert von Wüste Welle – „Seve
       <description>Di, 29.12.2026 | 19:30 · Epplehaus · Epplehaus
 Auch am Mi 30.12., Fr 01.01., Sa 02.01. – What is Folk Marathon? Folk Marathon is a five-day nonprofit grassroots gathering that brings together folk, traditional, and world musicians, dancers, and enthusiasts at the turn of the year. Each year, it takes place in a different European city—this time local non-profit organization for music …</description>
       <pubDate>Tue, 29 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Gift. Eine Ehegeschichte</title>
+      <link>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</link>
+      <guid>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</guid>
+      <description>Di, 29.12.2026 | 20:00 · Zimmertheater Tübingen · Zimmertheater
+Auch am Mi 30.12., Fr 08.01., Sa 16.01., Sa 23.01., Sa 30.01. … (10 Termine)</description>
+      <pubDate>Tue, 29 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Ensemble Transcendent zum Jahresausklang</title>
