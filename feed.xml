@@ -5,38 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:18:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:52:04 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Study Group: The Making of a Quagmire</title>
-      <link>https://www.kulturnetz-tuebingen.de/event/study-group-the-making-of-a-quagmire-3/</link>
-      <guid>https://www.kulturnetz-tuebingen.de/event/study-group-the-making-of-a-quagmire-3/</guid>
-      <description>Fr, 18.12.2026 | 17:30 · Deutsch-Amerikanisches Institut (d.a.i.) · Kulturnetz Tübingen
-Conversation group with d.a.i. teacher Scott Stelle Every fourth Friday of the month No longer significantly constrained by institutional checks, such as the Judiciary and Congress, Trump ordered two major military actions in 2026: the operation that captured Venezuelan President Nicolás Maduro, …</description>
-      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/09/books-3733892_1280-682x1024-2.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/09/books-3733892_1280-682x1024-2.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Fri, 18 Dec 2026 17:30:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>WE DUB Live Special ft. The Ammonites</title>
-      <link>https://www.epplehaus.de/event/we-dub-live-special-ft-the-ammonites/</link>
-      <guid>https://www.epplehaus.de/event/we-dub-live-special-ft-the-ammonites/</guid>
-      <description>Fr, 18.12.2026 | 20:00 · Epplehaus · Epplehaus
-WE DUB Live Special ft. The Ammonites (CH) Am 18.12. zum ersten mal in DE, live im Epplehaus – THE AMMONITES aus Schaffhausen 💥 Freut euch auf handgemachten Roots Reggae, inspiriert vom klassischen Studio One Sound, mit Liebe zu Ska, Lovers Rock, Dub und einem Hauch Soul, Funk und Rock. Früher als …</description>
-      <enclosure url="https://www.epplehaus.de/wp-content/uploads/2026/11/WeDub18-12-small.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://www.epplehaus.de/wp-content/uploads/2026/11/WeDub18-12-small.jpeg" medium="image" type="image/jpeg" />
-      <pubDate>Fri, 18 Dec 2026 20:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Solokonzert mit dem Songslam Jahressieger 2026: In Volo</title>
-      <link>https://club-voltaire.net/v/siegerkonzert-mit-dem-der-gewinnerin-des-songslam-jahresfinales-2026</link>
-      <guid>https://club-voltaire.net/v/siegerkonzert-mit-dem-der-gewinnerin-des-songslam-jahresfinales-2026</guid>
-      <description>Fr, 18.12.2026 | 20:00 · Club Voltaire · Club Voltaire
-Am 6. November hat er das große Jahrefinale des Songslam Tübingen gewonnen. Nun kommt er zurück in den Club Voltaire für sein Siegerkonzert. Sein Name ist Andy und er ist IN VOLO. In volo bedeutet „im Flug“ – und ist für ihn längst mehr als ein Künstlername. Als Liedermacher aus Graubünden ist er …</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/11/IN-VOLO-Pressefoto-03-scaled.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/11/IN-VOLO-Pressefoto-03-scaled.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Fri, 18 Dec 2026 20:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>Strange Kind Of Women</title>
       <link>https://sudhaus-tuebingen.de/programm/details/strange-kind-of-women-3.html</link>
@@ -134,6 +104,16 @@ Auch am Fr 22.01., Sa 06.02., Sa 06.03. – Party: Musik der 70er, 80er, 90er so
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/0/HF_Zeitgeist-f682961b.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/0/HF_Zeitgeist-f682961b.jpg" medium="image" type="image/jpeg" />
       <pubDate>Fri, 25 Dec 2026 21:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>VEB Kunstblume</title>
+      <link>https://club-voltaire.net/v/veb-kunstblume-4</link>
+      <guid>https://club-voltaire.net/v/veb-kunstblume-4</guid>
+      <description>Sa, 26.12.2026 | 20:30 · Club Voltaire · Club Voltaire
+Stilvolles Konzert mit der legendären Küchenliederchansonformation Es gibt auf dieser Welt lieb gewonnene Gewohnheiten, zum Beispiel das (früher) alljährliche Tübinger Zwischen-den-Jahren-Konzert der Chansonband VEB Kunstblume (damals: Tübingen, jetzt: Tübingen, Dresden, Hamburg). Im Jahre 1996 …</description>
+      <enclosure url="https://club-voltaire.net/wp-content/uploads/2022/10/VEBK1.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://club-voltaire.net/wp-content/uploads/2022/10/VEBK1.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Sat, 26 Dec 2026 20:30:00 +0100</pubDate>
     </item>
     <item>
       <title>Franz Mayer Experience</title>
