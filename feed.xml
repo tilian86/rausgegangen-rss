@@ -5,18 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:55:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:48:21 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Kindertheater „Hollas Haus“</title>
-      <link>https://club-voltaire.net/v/kindertheater-hollas-haus-4</link>
-      <guid>https://club-voltaire.net/v/kindertheater-hollas-haus-4</guid>
-      <description>So, 20.12.2026 | 14:00 · Club Voltaire · Club Voltaire
-Auch am Mo 21.12. – Das Theater Papilio spielt Geschichten aus der Mitte des Winters für alle ab drei In der längsten aller Winternächte erzählt Holla von all den kauzigen Bewohnern ihres verschneiten Dörfchens: Von den beiden Königen Holly und Eiche, von der vorwitzigen Schneegans, dem verfressenen Hirsch und Jack …</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2019/06/Bild_Holla-Schnee.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2019/06/Bild_Holla-Schnee.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Sun, 20 Dec 2026 14:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>"Weihnachtsmann vergiss mich nicht"</title>
       <link>https://sudhaus-tuebingen.de/programm/details/weihnachtsmann-vergiss-mich-nicht-3.html</link>
@@ -38,16 +28,6 @@ Auch am Mo 25.01., Di 23.02., Mo 15.03. – Musik/Konzert, Offenes Singen: Singe
       <pubDate>Tue, 22 Dec 2026 19:00:00 +0100</pubDate>
     </item>
     <item>
-      <title>Jazzclub XMAS Special</title>
-      <link>https://club-voltaire.net/v/jazzclub-xmas-special</link>
-      <guid>https://club-voltaire.net/v/jazzclub-xmas-special</guid>
-      <description>Mi, 23.12.2026 | 20:30 · Jazzclub im Club Voltaire · Club Voltaire
-Alle Jahre wieder … treffen sich Musiker aus dem Jazzclub am letzten Mittwoch vor Weihnachten zum fröhlichen Jammen, um sich und ihren Gästen die Zeit bis zum Christkindl unterhaltsam zu verkürzen und den Abschluss einer tollen Konzertsaison zu feiern. Wer alles dabei ist? Überraschung! Mehr wird …</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/10/Chrim-New-Year_-scaled.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/10/Chrim-New-Year_-scaled.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Wed, 23 Dec 2026 20:30:00 +0100</pubDate>
-    </item>
-    <item>
       <title>Zeitgeist</title>
       <link>https://sudhaus-tuebingen.de/programm/details/zeitgeist-54.html</link>
       <guid>https://sudhaus-tuebingen.de/programm/details/zeitgeist-54.html</guid>
@@ -56,16 +36,6 @@ Auch am Fr 22.01., Sa 06.02., Sa 06.03. – Party: Musik der 70er, 80er, 90er so
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/0/HF_Zeitgeist-f682961b.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/0/HF_Zeitgeist-f682961b.jpg" medium="image" type="image/jpeg" />
       <pubDate>Fri, 25 Dec 2026 21:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>VEB Kunstblume</title>
-      <link>https://club-voltaire.net/v/veb-kunstblume-4</link>
-      <guid>https://club-voltaire.net/v/veb-kunstblume-4</guid>
-      <description>Sa, 26.12.2026 | 20:30 · Club Voltaire · Club Voltaire
-Stilvolles Konzert mit der legendären Küchenliederchansonformation Es gibt auf dieser Welt lieb gewonnene Gewohnheiten, zum Beispiel das (früher) alljährliche Tübinger Zwischen-den-Jahren-Konzert der Chansonband VEB Kunstblume (damals: Tübingen, jetzt: Tübingen, Dresden, Hamburg). Im Jahre 1996 …</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2022/10/VEBK1.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2022/10/VEBK1.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Sat, 26 Dec 2026 20:30:00 +0100</pubDate>
     </item>
     <item>
       <title>Franz Mayer Experience</title>
@@ -98,32 +68,12 @@ Musik/Konzert, Disco, Funk &amp; Rock: präsentiert von Wüste Welle – „Seve
       <pubDate>Mon, 28 Dec 2026 19:00:00 +0100</pubDate>
     </item>
     <item>
-      <title>EMU-HERBST Trio</title>
-      <link>https://club-voltaire.net/v/emu-herbst-trio</link>
-      <guid>https://club-voltaire.net/v/emu-herbst-trio</guid>
-      <description>Mo, 28.12.2026 | 20:00 · Club Voltaire · Club Voltaire
-HERBST zeitlose Lieder EMU-HERBST, das Schwabentrio, trägt in seinem Programm eigene, eigenwillige Texte zu bekannten Pop- und Rocktiteln vor, hat aber auch eigene Stücke mit im Gepäck. Welthits werden schwäbisch interpretiert und erhalten dadurch eine ganz neue Bedeutung. Witzig, teilweise skurril …</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/11/emu-foto-e1794596624593.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/11/emu-foto-e1794596624593.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Mon, 28 Dec 2026 20:00:00 +0100</pubDate>
-    </item>
-    <item>
       <title>Folkmarathon</title>
       <link>https://www.epplehaus.de/event/folkmarathon/</link>
       <guid>https://www.epplehaus.de/event/folkmarathon/</guid>
       <description>Di, 29.12.2026 | 19:30 · Epplehaus · Epplehaus
 Auch am Mi 30.12., Fr 01.01., Sa 02.01. – What is Folk Marathon? Folk Marathon is a five-day nonprofit grassroots gathering that brings together folk, traditional, and world musicians, dancers, and enthusiasts at the turn of the year. Each year, it takes place in a different European city—this time local non-profit organization for music …</description>
       <pubDate>Tue, 29 Dec 2026 19:30:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>NAKED &amp; FAMOUS</title>
-      <link>https://club-voltaire.net/v/naked-famous</link>
-      <guid>https://club-voltaire.net/v/naked-famous</guid>
-      <description>Di, 29.12.2026 | 20:00 · Club Voltaire · Club Voltaire
-Happy songs of heartache and homesickness, from the heart to your soul, sometimes naked, always famous and definitely with a lot of emotion. Englischer Humor trifft auf schwäbische Zuverlässigkeit oder Mini auf Mercedes-Benz, Freddie Mercury an der Bar mit Paolo Conte, das Chiemgau liegt direkt …</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/11/nf_presse-2-small.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/11/nf_presse-2-small.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Gift. Eine Ehegeschichte</title>
