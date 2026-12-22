@@ -5,18 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:50:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:59:22 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Kindertheater „Hollas Haus“ – AUSVERKAUFT</title>
-      <link>https://club-voltaire.net/v/kindertheater-hollas-haus-4</link>
-      <guid>https://club-voltaire.net/v/kindertheater-hollas-haus-4</guid>
-      <description>Mo, 21.12.2026 | 10:00 · Club Voltaire · Club Voltaire
-Diese Vorstellung ist ausverkauft – Das Theater Papilio spielt Geschichten aus der Mitte des Winters für alle ab drei In der längsten aller Winternächte erzählt Holla von all den kauzigen Bewohnern ihres verschneiten Dörfchens: Von den beiden Königen Holly und Eiche, von der vorwitzigen Schneegans, …</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2019/06/Bild_Holla-Schnee.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2019/06/Bild_Holla-Schnee.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Mon, 21 Dec 2026 10:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>Aus voller Kehle...für die Seele</title>
       <link>https://sudhaus-tuebingen.de/programm/details/aus-voller-kehle-fur-die-seele-44.html</link>
@@ -150,6 +140,16 @@ Kabarett/Comedy, Theater/Kleinkunst, Reime, Tricks &amp; Comedy: Zickzack zum Ze
       <description>Do, 31.12.2026 | 18:00 · Zimmertheater im Löwen Tübingen · Zimmertheater
 Auch am Sa 09.01., Do 21.01., Fr 22.01., Do 25.02., Fr 26.02. … (8 Termine)</description>
       <pubDate>Thu, 31 Dec 2026 18:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>NIX WIE RAUs &amp; HASA</title>
+      <link>https://sudhaus-tuebingen.de/programm/details/nix-wie-raus-hasa.html</link>
+      <guid>https://sudhaus-tuebingen.de/programm/details/nix-wie-raus-hasa.html</guid>
+      <description>Di, 05.01.2027 | 19:30 (Einlass) · Sudhaus Tübingen · Sudhaus Theatersaal · Sudhaus
+Musik/Konzert, Rock/Pop: Die TÜ-RTeltauben – In der losen Reihe von HASAs Doppelkonzerten im Sudhaus-Theatersaal kommt es nun zu einer besonders prickelnden Affäre: die TÜ-RTeltauben geben sich ein regional-musikalisches Stelldichein! Die originelle Reutlinger …</description>
+      <enclosure url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_05_HF_T%C3%9CrteltaubenHASA-3485c67a.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_05_HF_T%C3%9CrteltaubenHASA-3485c67a.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Tue, 05 Jan 2027 19:30:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
