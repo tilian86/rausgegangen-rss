@@ -5,18 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:14:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:09:34 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Aus voller Kehle...für die Seele</title>
-      <link>https://sudhaus-tuebingen.de/programm/details/aus-voller-kehle-fur-die-seele-44.html</link>
-      <guid>https://sudhaus-tuebingen.de/programm/details/aus-voller-kehle-fur-die-seele-44.html</guid>
-      <description>Di, 22.12.2026 | 19:00 (Einlass) · Sudhaus Tübingen · Sudhaus Saal · Sudhaus
-Auch am Mo 25.01., Di 23.02., Mo 15.03. – Musik/Konzert, Offenes Singen: Singen für alle mit Patrick Bopp alias Memphis (Füenf)! – „AUS VOLLER KEHLE für die Seele“ richtet sich an alle Menschen, die gerne singen! Es sind wirklich alle gemeint: Jene, die denken, dass sie gar nicht singen können, es ein wenig können oder es oft tun. „Aus voll</description>
-      <enclosure url="https://sudhaus-tuebingen.de/assets/images/6/HF_VolleKehle-71b06a84.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://sudhaus-tuebingen.de/assets/images/6/HF_VolleKehle-71b06a84.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>Jazzclub XMAS Special</title>
       <link>https://club-voltaire.net/v/jazzclub-xmas-special</link>
@@ -152,6 +142,16 @@ Auch am Sa 09.01., Do 21.01., Fr 22.01., Do 25.02., Fr 26.02. … (8 Termine)</d
       <pubDate>Thu, 31 Dec 2026 18:00:00 +0100</pubDate>
     </item>
     <item>
+      <title>Jakob Nacken &amp; Die Toyboys • Silvester special!</title>
+      <link>https://sudhaus-tuebingen.de/programm/details/jakob-nacken-die-toyboys-silvester-special-2.html</link>
+      <guid>https://sudhaus-tuebingen.de/programm/details/jakob-nacken-die-toyboys-silvester-special-2.html</guid>
+      <description>Do, 31.12.2026 | 19:00 (Einlass) · Sudhaus Tübingen · Sudhaus Saal · Sudhaus
+Musik/Konzert, ImproKonzert: Das Impro-Konzert zum Jahreswechsel – Ein Konzert, bei dem vorher keiner weiß, was passiert. Auch nicht die Band selbst. Das bieten nur „Jakob Nacken &amp; Die Toyboys“. Lasst euch überraschen von einem Jahresausklang der besonderen Art, bei dem vielleicht auch …</description>
+      <enclosure url="https://sudhaus-tuebingen.de/assets/images/f/Toyboys2024Neu-8835f929.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://sudhaus-tuebingen.de/assets/images/f/Toyboys2024Neu-8835f929.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Thu, 31 Dec 2026 19:00:00 +0100</pubDate>
+    </item>
+    <item>
       <title>NIX WIE RAUs &amp; HASA</title>
       <link>https://sudhaus-tuebingen.de/programm/details/nix-wie-raus-hasa.html</link>
       <guid>https://sudhaus-tuebingen.de/programm/details/nix-wie-raus-hasa.html</guid>
@@ -160,6 +160,34 @@ Musik/Konzert, Rock/Pop: Die TÜ-RTeltauben – In der losen Reihe von HASAs Dop
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_05_HF_T%C3%9CrteltaubenHASA-3485c67a.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_05_HF_T%C3%9CrteltaubenHASA-3485c67a.jpg" medium="image" type="image/jpeg" />
       <pubDate>Tue, 05 Jan 2027 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Heilkunst - Magie - Medizin</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/heilkunst-magie-medizin/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/heilkunst-magie-medizin/</guid>
+      <description>Mi, 06.01.2027 | 10:15 · Schloss Hohentübingen, Burgsteige 11, Aufgang Uhrenturm, Raum 136 · Uni Tübingen
+Prof. Dr. Wiebke Meinhold, Universität Tübingen – Wissenschaft fragt danach, wie Dinge wirklich sind. Diese Frage beschäftigt Menschen nicht erst seit der Neuzeit, sondern nachweislich so lang wie menschliches Denken überliefert ist, d.h. seit Erfindung der Schrift um 3200 v. Chr. Im Zentrum steht d</description>
+      <pubDate>Wed, 06 Jan 2027 10:15:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>German-American Stammtisch</title>
+      <link>https://www.kulturnetz-tuebingen.de/event/german-american-stammtisch-13/</link>
+      <guid>https://www.kulturnetz-tuebingen.de/event/german-american-stammtisch-13/</guid>
+      <description>Mi, 06.01.2027 | 19:30 · HAUPTbahnhof Restaurant · Kulturnetz Tübingen
+All Germans and Americans looking for a night of good conversation are cordially invited to join our German-American Stammtisch! You can look forward to an exciting exchange with d.a.i. teacher Luke Ogden and the friendly group every first Wednesday of the month at the HAUPTbahnhof restaurant. Come …</description>
+      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/09/Stammtisch.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/09/Stammtisch.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Wed, 06 Jan 2027 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Jazzclub Jamsession</title>
+      <link>https://club-voltaire.net/v/jazzclub-jamsession-20</link>
+      <guid>https://club-voltaire.net/v/jazzclub-jamsession-20</guid>
+      <description>Mi, 06.01.2027 | 20:30 · Jazzclub im Club Voltaire · Club Voltaire
+Auch am Mi 03.02. – Unsere Session-Band mit Martin Trostel (p), Yaron Stavi (b) und Lutz Gross (dr) eröffnet den Abend und lädt anschließend zum gemeinsamen Jammen ein. Let’s Jam! Eintritt frei</description>
+      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/10/Jam-Session2-www.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/10/Jam-Session2-www.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Wed, 06 Jan 2027 20:30:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
