@@ -5,18 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:04:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:10:35 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Jazzclub XMAS Special</title>
-      <link>https://club-voltaire.net/v/jazzclub-xmas-special</link>
-      <guid>https://club-voltaire.net/v/jazzclub-xmas-special</guid>
-      <description>Mi, 23.12.2026 | 20:30 · Jazzclub im Club Voltaire · Club Voltaire
-Alle Jahre wieder … treffen sich Musiker aus dem Jazzclub am letzten Mittwoch vor Weihnachten zum fröhlichen Jammen, um sich und ihren Gästen die Zeit bis zum Christkindl unterhaltsam zu verkürzen und den Abschluss einer tollen Konzertsaison zu feiern. Wer alles dabei ist? Überraschung! Mehr wird …</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/10/Chrim-New-Year_-scaled.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/10/Chrim-New-Year_-scaled.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Wed, 23 Dec 2026 20:30:00 +0100</pubDate>
-    </item>
     <item>
       <title>Zeitgeist</title>
       <link>https://sudhaus-tuebingen.de/programm/details/zeitgeist-54.html</link>
@@ -188,6 +178,36 @@ Auch am Mi 03.02. – Unsere Session-Band mit Martin Trostel (p), Yaron Stavi (b
       <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/10/Jam-Session2-www.jpg" type="image/jpeg" length="0" />
       <media:content url="https://club-voltaire.net/wp-content/uploads/2026/10/Jam-Session2-www.jpg" medium="image" type="image/jpeg" />
       <pubDate>Wed, 06 Jan 2027 20:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Needle Craft: Learning by Doing</title>
+      <link>https://www.kulturnetz-tuebingen.de/event/needle-craft-learning-by-doing-27/</link>
+      <guid>https://www.kulturnetz-tuebingen.de/event/needle-craft-learning-by-doing-27/</guid>
+      <description>Do, 07.01.2027 | 17:30 · Deutsch-Amerikanisches Institut (d.a.i.) · Kulturnetz Tübingen
+Auch am Fr 22.01. – Playing with textiles nach dem “show and tell”-Prinzip. Jeden zweiten Donnerstag Egal ob nähen, stricken, häkeln oder sticken: Jeden zweiten Donnerstag lädt das d.a.i. zu einer gemütlichen Handarbeitsrunde mit Kaffee und Tee ein. In ungezwungener Atmosphäre kann jede*r dem eigenen Hobby nachgehen …</description>
+      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/09/needlecraft-1-1080x1536-1.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/09/needlecraft-1-1080x1536-1.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Thu, 07 Jan 2027 17:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Fantasy Adventure: D&amp;D Roleplay Nights</title>
+      <link>https://www.kulturnetz-tuebingen.de/event/fantasy-adventure-dd-roleplay-nights-14/</link>
+      <guid>https://www.kulturnetz-tuebingen.de/event/fantasy-adventure-dd-roleplay-nights-14/</guid>
+      <description>Do, 07.01.2027 | 17:30 · Deutsch-Amerikanisches Institut (d.a.i.) · Kulturnetz Tübingen
+Gaming in English and Tabletop Every first Thursday of the month Join us for a round of dice and good fun with our resident game master Kevin Witz. Whether you’re interested in trying out pen and paper games for the first time or you’re a master of all tabletop pastimes, you’re welcome to join in …</description>
+      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/09/DD-1-768x960-1.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/09/DD-1-768x960-1.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Thu, 07 Jan 2027 17:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Full Moon Fever</title>
+      <link>https://sudhaus-tuebingen.de/programm/details/full-moon-fever.html</link>
+      <guid>https://sudhaus-tuebingen.de/programm/details/full-moon-fever.html</guid>
+      <description>Do, 07.01.2027 | 19:30 (Einlass) · Sudhaus Tübingen · Sudhaus Theatersaal · Sudhaus
+Musik/Konzert, Rock, Blues &amp; Soul: Rock, Blues &amp; Soul mit Charakter – Full Moon Fever sind eine in der Region Stuttgart beheimatete Band, die Rock, Blues und Soul aus den vergangenen 60 Jahren in eigenen, charakterstarken Arrangements auf die Bühne bringt. Mit großer musikalischer …</description>
+      <enclosure url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_07_HF_FullMoonFever-0c148602.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_07_HF_FullMoonFever-0c148602.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Thu, 07 Jan 2027 19:30:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
