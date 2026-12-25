@@ -5,7 +5,7 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:00:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:19:38 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Zeitgeist</title>
@@ -208,6 +208,36 @@ Musik/Konzert, Rock, Blues &amp; Soul: Rock, Blues &amp; Soul mit Charakter – 
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_07_HF_FullMoonFever-0c148602.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_07_HF_FullMoonFever-0c148602.jpg" medium="image" type="image/jpeg" />
       <pubDate>Thu, 07 Jan 2027 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Öffentliche Führung durch die Jahresausstellung der arTÜthek</title>
+      <link>https://www.kulturnetz-tuebingen.de/event/oeffentliche-fuehrung-durch-die-jahresausstellung-der-artuethek/</link>
+      <guid>https://www.kulturnetz-tuebingen.de/event/oeffentliche-fuehrung-durch-die-jahresausstellung-der-artuethek/</guid>
+      <description>Fr, 08.01.2027 | 15:00 · Landratsamt Tübingen · Kulturnetz Tübingen
+Auch am Mi 13.01. – Die arTÜthek ist eine Internetplattform, über die Kunst aus der Region gemietet und gekauft werden kann. Gerade die Miet-Option kann eine interessante und preisgünstige Möglichkeit darstellen, ein originales Kunstwerk auszuprobieren und in den eigenen vier Wänden wirken zu lassen. Eine vielseitige …</description>
+      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/11/artuetheksymbol_mit_Rahmen-768x512-1.png" type="image/png" length="0" />
+      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/11/artuetheksymbol_mit_Rahmen-768x512-1.png" medium="image" type="image/png" />
+      <pubDate>Fri, 08 Jan 2027 15:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Book &amp; Film: Nuremberg and Beyond: The Battle for Justice and Truth</title>
+      <link>https://www.kulturnetz-tuebingen.de/event/book-film-nuremberg-and-beyond-the-battle-for-justice-and-truth/</link>
+      <guid>https://www.kulturnetz-tuebingen.de/event/book-film-nuremberg-and-beyond-the-battle-for-justice-and-truth/</guid>
+      <description>Fr, 08.01.2027 | 19:00 · Deutsch-Amerikanisches Institut (d.a.i.) · Kulturnetz Tübingen
+Conversation group with d.a.i. teacher Scott Stelle Every first Friday of the month Few could have imagined that antisemitism would once again become so widespread in Europe and the United States, or that far-right political parties would gain such prominence. At a time when Holocaust remembrance …</description>
+      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/sasun-bughdaryan-oA1aVtEcWaE-unsplash.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/sasun-bughdaryan-oA1aVtEcWaE-unsplash.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Fri, 08 Jan 2027 19:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Layla</title>
+      <link>https://sudhaus-tuebingen.de/programm/details/layla-3.html</link>
+      <guid>https://sudhaus-tuebingen.de/programm/details/layla-3.html</guid>
+      <description>Fr, 08.01.2027 | 19:30 (Einlass) · Sudhaus Tübingen · Sudhaus Theatersaal · Sudhaus
+Auch am Sa 09.01. – Musik/Konzert, Blues Rock: The Eric Clapton tribute band – „Change the world“ ist einer der bekanntesten Titel von Eric Clapton. Die Band LAYLA hat sich das Motto zu ihrem 10-jährigen Bestehen zum Anlass genommen ihr reichhaltiges Clapton-Repertoire erneut unter die Lupe zu …</description>
+      <enclosure url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_08-09_HF_Layla-2ff2389f.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_08-09_HF_Layla-2ff2389f.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Fri, 08 Jan 2027 19:30:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
