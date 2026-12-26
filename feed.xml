@@ -5,18 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:06:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:49:03 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Zeitgeist</title>
-      <link>https://sudhaus-tuebingen.de/programm/details/zeitgeist-54.html</link>
-      <guid>https://sudhaus-tuebingen.de/programm/details/zeitgeist-54.html</guid>
-      <description>Fr, 25.12.2026 | 21:00 (Einlass) · Sudhaus Tübingen · Sudhaus Foyer · Sudhaus
-Auch am Fr 22.01., Sa 06.02., Sa 06.03. – Party: Musik der 70er, 80er, 90er sowie 20XX – Alles begann vor vielen Jahren im Club Zoo (wer sich noch daran erinnert) und nach dessen Schließung hat diese legendäre Veranstaltung schließlich vor knapp 10 Jahren im Sudhaus ein neues Zuhause gefunden. Gemäß dem …</description>
-      <enclosure url="https://sudhaus-tuebingen.de/assets/images/0/HF_Zeitgeist-f682961b.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://sudhaus-tuebingen.de/assets/images/0/HF_Zeitgeist-f682961b.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Fri, 25 Dec 2026 21:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>VEB Kunstblume</title>
       <link>https://club-voltaire.net/v/veb-kunstblume-4</link>
@@ -238,6 +228,26 @@ Auch am Sa 09.01. – Musik/Konzert, Blues Rock: The Eric Clapton tribute band �
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_08-09_HF_Layla-2ff2389f.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_08-09_HF_Layla-2ff2389f.jpg" medium="image" type="image/jpeg" />
       <pubDate>Fri, 08 Jan 2027 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>PUT THE FUNK OUT THERE</title>
+      <link>https://www.epplehaus.de/event/put-the-funk-out-there/</link>
+      <guid>https://www.epplehaus.de/event/put-the-funk-out-there/</guid>
+      <description>Sa, 09.01.2027 | 21:00 · Epplehaus · Epplehaus
+PUT THE FUNK OUT THERE – Neues Jahr – Neue Veranstaltung! 09.01.2027 // 21 Uhr // Epplehaus Tübingen @dj_philow und Schwierz kommen mit einer neuen Party-Reihe um die Ecke. Eine Veranstaltung – viele Schallplatten und genreübergreifende Musik. Funk, Soul, Hip-Hop, Afro-Beat, Brazil, Jazz, Disco…. …</description>
+      <enclosure url="https://www.epplehaus.de/wp-content/uploads/2026/12/putthefunk_small.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.epplehaus.de/wp-content/uploads/2026/12/putthefunk_small.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Sat, 09 Jan 2027 21:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Frauen*Disco</title>
+      <link>https://club-voltaire.net/v/frauendisco-19</link>
+      <guid>https://club-voltaire.net/v/frauendisco-19</guid>
+      <description>Sa, 09.01.2027 | 21:00 · Club Voltaire · Club Voltaire
+Für alle Frauen*/FLINTA* HeLIAs (female clubsound/charts) homy (synth-pop/disco) Eintritt: 6,- Euro</description>
+      <enclosure url="https://club-voltaire.net/wp-content/uploads/2023/03/FrauenDisco-scaled-e1754333748778.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://club-voltaire.net/wp-content/uploads/2023/03/FrauenDisco-scaled-e1754333748778.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Sat, 09 Jan 2027 21:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
