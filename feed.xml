@@ -5,28 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:55:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:57:40 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>VEB Kunstblume</title>
-      <link>https://club-voltaire.net/v/veb-kunstblume-4</link>
-      <guid>https://club-voltaire.net/v/veb-kunstblume-4</guid>
-      <description>Sa, 26.12.2026 | 20:30 · Club Voltaire · Club Voltaire
-Stilvolles Konzert mit der legendären Küchenliederchansonformation Es gibt auf dieser Welt lieb gewonnene Gewohnheiten, zum Beispiel das (früher) alljährliche Tübinger Zwischen-den-Jahren-Konzert der Chansonband VEB Kunstblume (damals: Tübingen, jetzt: Tübingen, Dresden, Hamburg). Im Jahre 1996 …</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2022/10/VEBK1.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2022/10/VEBK1.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Sat, 26 Dec 2026 20:30:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>WeDub – Family Session</title>
-      <link>https://www.epplehaus.de/event/wedub-family-session/</link>
-      <guid>https://www.epplehaus.de/event/wedub-family-session/</guid>
-      <description>Sa, 26.12.2026 | 21:00 · Epplehaus · Epplehaus
-oder gerne auch mehr.</description>
-      <enclosure url="https://www.epplehaus.de/wp-content/uploads/2026/12/WeDub-26-12-e1797951079681.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://www.epplehaus.de/wp-content/uploads/2026/12/WeDub-26-12-e1797951079681.jpeg" medium="image" type="image/jpeg" />
-      <pubDate>Sat, 26 Dec 2026 21:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>Franz Mayer Experience</title>
       <link>https://sudhaus-tuebingen.de/programm/details/franz-mayer-experience-4.html</link>
@@ -90,7 +70,7 @@ Happy songs of heartache and homesickness, from the heart to your soul, sometime
       <link>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</link>
       <guid>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</guid>
       <description>Di, 29.12.2026 | 20:00 · Zimmertheater Tübingen · Zimmertheater
-Auch am Mi 30.12., Fr 08.01., Sa 16.01., Sa 23.01., Sa 30.01. … (10 Termine)</description>
+Auch am Mi 30.12., Fr 08.01., Sa 16.01., Sa 23.01., Sa 30.01. … (11 Termine)</description>
       <pubDate>Tue, 29 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
@@ -248,6 +228,21 @@ Für alle Frauen*/FLINTA* HeLIAs (female clubsound/charts) homy (synth-pop/disco
       <enclosure url="https://club-voltaire.net/wp-content/uploads/2023/03/FrauenDisco-scaled-e1754333748778.jpg" type="image/jpeg" length="0" />
       <media:content url="https://club-voltaire.net/wp-content/uploads/2023/03/FrauenDisco-scaled-e1754333748778.jpg" medium="image" type="image/jpeg" />
       <pubDate>Sat, 09 Jan 2027 21:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Von Graf Eberhard bis Goethe – Palmen und ihre Geschichten</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/von-graf-eberhard-bis-goethe-palmen-und-ihre-geschichten/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/von-graf-eberhard-bis-goethe-palmen-und-ihre-geschichten/</guid>
+      <description>So, 10.01.2027 | 14:00 · Botanischer Garten, Auf der Morgenstelle · Uni Tübingen
+Alexandra Kehl – Palmen sind eine besonders vielseitige Pflanzenfamilie und wecken bei uns vor allem Gedanken an Urlaub, Sonne und Meer. Dass sie auch Herrscher, Dichter und Forscher beschäftigt haben, zeigt schon die Universität Tübingen: Ihr Gründer, Graf Eberhard im Bart, wählte die Palme als per</description>
+      <pubDate>Sun, 10 Jan 2027 14:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>PRIMA FACIE</title>
+      <link>https://www.zimmertheater-tuebingen.de/event/prima-facie-st-ckeinf-hrung-19-30-uhr-2589473</link>
+      <guid>https://www.zimmertheater-tuebingen.de/event/prima-facie-st-ckeinf-hrung-19-30-uhr-2589473</guid>
+      <description>So, 10.01.2027 | 20:00 · Zimmertheater Tübingen · Zimmertheater</description>
+      <pubDate>Sun, 10 Jan 2027 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
