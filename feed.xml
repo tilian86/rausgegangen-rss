@@ -5,28 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:21:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:48:24 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Franz Mayer Experience</title>
-      <link>https://sudhaus-tuebingen.de/programm/details/franz-mayer-experience-4.html</link>
-      <guid>https://sudhaus-tuebingen.de/programm/details/franz-mayer-experience-4.html</guid>
-      <description>So, 27.12.2026 | 19:00 (Einlass) · Sudhaus Tübingen · Sudhaus Saal · Sudhaus
-Musik/Konzert, Pop: feat. Alex Köberlein und seine Rottweiler – Welthits wieder im schwäbischen Original Alex Köberlein , der Schwoißfuaß- und Grachmusikoffsänger ist seit 2023, erstaunlich erfolgreich, wieder auf den süddeutschen Bühnen unterwegs. Die in Rottweil 2022 gegründete …</description>
-      <enclosure url="https://sudhaus-tuebingen.de/assets/images/7/2026_12_27_HF_FranzMayerExperience-7acafde8.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://sudhaus-tuebingen.de/assets/images/7/2026_12_27_HF_FranzMayerExperience-7acafde8.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Welcome (home)</title>
-      <link>https://www.epplehaus.de/event/welcome-home-2/</link>
-      <guid>https://www.epplehaus.de/event/welcome-home-2/</guid>
-      <description>So, 27.12.2026 | 20:00 · Epplehaus · Epplehaus
-Konzert &amp; Party ♫ Lummerland ♪ Blütenstaub ♥ Kuba’s Lounge ♠ Alien Love Call Aftershow: T-Bone &amp; Frederik Neu</description>
-      <enclosure url="https://www.epplehaus.de/wp-content/uploads/2026/11/Kuba_small.png" type="image/png" length="0" />
-      <media:content url="https://www.epplehaus.de/wp-content/uploads/2026/11/Kuba_small.png" medium="image" type="image/png" />
-      <pubDate>Sun, 27 Dec 2026 20:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>Sonic Love &amp; The Rock Revolution</title>
       <link>https://sudhaus-tuebingen.de/programm/details/sonic-love-the-rock-revolution-6.html</link>
@@ -200,6 +180,16 @@ Conversation group with d.a.i. teacher Scott Stelle Every first Friday of the mo
       <pubDate>Fri, 08 Jan 2027 19:00:00 +0100</pubDate>
     </item>
     <item>
+      <title>Friends &amp; Friends</title>
+      <link>https://sudhaus-tuebingen.de/programm/details/friends-friends.html</link>
+      <guid>https://sudhaus-tuebingen.de/programm/details/friends-friends.html</guid>
+      <description>Fr, 08.01.2027 | 19:00 (Einlass) · Sudhaus Tübingen · Sudhaus Saal · Sudhaus
+Musik/Konzert, Chor: Rock, Pop &amp; Gospel – Am 8. Januar 2027 verwandelt sich das Sudhaus Tübingen in einen Ort voller Energie, Emotionen und stimmgewaltigem Sound. Unter dem Namen Friends and Friends laden die Chöre rund um Chorleiter Anton Roggenstein zu einem …</description>
+      <enclosure url="https://sudhaus-tuebingen.de/assets/images/f/2027-01-08_HF_Friends_Gospelchor-566bb16e.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://sudhaus-tuebingen.de/assets/images/f/2027-01-08_HF_Friends_Gospelchor-566bb16e.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Fri, 08 Jan 2027 19:00:00 +0100</pubDate>
+    </item>
+    <item>
       <title>Layla</title>
       <link>https://sudhaus-tuebingen.de/programm/details/layla-3.html</link>
       <guid>https://sudhaus-tuebingen.de/programm/details/layla-3.html</guid>
@@ -243,6 +233,24 @@ Alexandra Kehl – Palmen sind eine besonders vielseitige Pflanzenfamilie und we
       <guid>https://www.zimmertheater-tuebingen.de/event/prima-facie-st-ckeinf-hrung-19-30-uhr-2589473</guid>
       <description>So, 10.01.2027 | 20:00 · Zimmertheater Tübingen · Zimmertheater</description>
       <pubDate>Sun, 10 Jan 2027 20:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Kulturgut und Beziehungspflege: Was erwarten wir heute von kulturellem Erbe?</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/kulturgut-und-beziehungspflege-was-erwarten-wir-heute-von-kulturellem-erbe/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/kulturgut-und-beziehungspflege-was-erwarten-wir-heute-von-kulturellem-erbe/</guid>
+      <description>Mo, 11.01.2027 | 18:15 · Hörsaal 21, Kupferbau, Hölderlinstr. 5 · Uni Tübingen · Studium Generale
+Thomas Thiemeyer, Tübingen – Zoom-Link: https://zoom.us/j/95977375594?pwd=EU3V0mmBCvMBHxaHo7vLzxTkxxuaYJ.1</description>
+      <pubDate>Mon, 11 Jan 2027 18:15:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>LP – Listening Pleasures</title>
+      <link>https://club-voltaire.net/v/lp-listening-pleasures-33</link>
+      <guid>https://club-voltaire.net/v/lp-listening-pleasures-33</guid>
+      <description>Mo, 11.01.2027 | 20:00 · Club Voltaire · Club Voltaire
+Im Zeitalter von Playlisten, Shuffle-Funktion und Spotify schalten wir einen Gang zurück und den Plattenspieler ein. Bei „ Listening Pleasures “ geht es ganz ums Hören: ein Album – eine LP – in voller Länge, komplett am Stück und ohne (Werbe-)Unterbrechung. Denn nur so kann ein Album seine magische …</description>
+      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/12/Bowie_Black_Star_lowres.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/12/Bowie_Black_Star_lowres.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Mon, 11 Jan 2027 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
