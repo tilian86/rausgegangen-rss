@@ -5,7 +5,7 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:59:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:00:28 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Folkmarathon</title>
@@ -23,14 +23,6 @@ Auch am Mi 30.12., Fr 01.01., Sa 02.01. – What is Folk Marathon? Folk Marathon
 Happy songs of heartache and homesickness, from the heart to your soul, sometimes naked, always famous and definitely with a lot of emotion. Englischer Humor trifft auf schwäbische Zuverlässigkeit oder Mini auf Mercedes-Benz, Freddie Mercury an der Bar mit Paolo Conte, das Chiemgau liegt direkt …</description>
       <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/11/nf_presse-2-small.jpg" type="image/jpeg" length="0" />
       <media:content url="https://club-voltaire.net/wp-content/uploads/2026/11/nf_presse-2-small.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Gift. Eine Ehegeschichte</title>
-      <link>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</link>
-      <guid>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</guid>
-      <description>Di, 29.12.2026 | 20:00 · Zimmertheater Tübingen · Zimmertheater
-Auch am Mi 30.12., Fr 08.01., Sa 16.01., Sa 23.01., Sa 30.01. … (12 Termine)</description>
       <pubDate>Tue, 29 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
@@ -52,6 +44,14 @@ Kabarett/Comedy, Theater/Kleinkunst, Reime, Tricks &amp; Comedy: Zickzack zum Ze
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/3/helgehomepageNEU-eb6cbecf.png" type="image/png" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/3/helgehomepageNEU-eb6cbecf.png" medium="image" type="image/png" />
       <pubDate>Wed, 30 Dec 2026 19:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Gift. Eine Ehegeschichte</title>
+      <link>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</link>
+      <guid>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</guid>
+      <description>Mi, 30.12.2026 | 20:00 · Zimmertheater Tübingen · Zimmertheater
+Auch am Fr 08.01., Sa 16.01., Sa 23.01., Sa 30.01., Sa 06.02. … (11 Termine)</description>
+      <pubDate>Wed, 30 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Heisenberg</title>
