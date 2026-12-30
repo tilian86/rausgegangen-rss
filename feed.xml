@@ -5,7 +5,7 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:33:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:48:12 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Ensemble Transcendent zum Jahresausklang</title>
@@ -35,14 +35,6 @@ Kabarett/Comedy, Theater/Kleinkunst, Reime, Tricks &amp; Comedy: Zickzack zum Ze
 Auch am Fr 01.01., Sa 02.01. – more infos coming soon</description>
       <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/11/logo_green.jpg" type="image/jpeg" length="0" />
       <media:content url="https://club-voltaire.net/wp-content/uploads/2026/11/logo_green.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Wed, 30 Dec 2026 20:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Gift. Eine Ehegeschichte</title>
-      <link>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</link>
-      <guid>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</guid>
-      <description>Mi, 30.12.2026 | 20:00 · Zimmertheater Tübingen · Zimmertheater
-Auch am Fr 08.01., Sa 16.01., Sa 23.01., Sa 30.01., Sa 06.02. … (11 Termine)</description>
       <pubDate>Wed, 30 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
@@ -170,6 +162,14 @@ Auch am Sa 09.01. – Musik/Konzert, Blues Rock: The Eric Clapton tribute band �
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_08-09_HF_Layla-2ff2389f.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/6/2027_01_08-09_HF_Layla-2ff2389f.jpg" medium="image" type="image/jpeg" />
       <pubDate>Fri, 08 Jan 2027 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Gift. Eine Ehegeschichte</title>
+      <link>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</link>
+      <guid>https://www.zimmertheater-tuebingen.de/event/gift-eine-ehegeschichte-kostprobe-st-ckeinf-hrung-19-30-uhr-2589753</guid>
+      <description>Fr, 08.01.2027 | 20:00 · Zimmertheater Tübingen · Zimmertheater
+Auch am Sa 16.01., Sa 23.01., Sa 30.01., Sa 06.02., Do 11.02. … (10 Termine)</description>
+      <pubDate>Fri, 08 Jan 2027 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Rainer Tempel New Quartet</title>
