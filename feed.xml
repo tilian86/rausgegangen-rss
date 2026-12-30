@@ -5,26 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:33:06 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Folkmarathon</title>
-      <link>https://www.epplehaus.de/event/folkmarathon/</link>
-      <guid>https://www.epplehaus.de/event/folkmarathon/</guid>
-      <description>Di, 29.12.2026 | 19:30 · Epplehaus · Epplehaus
-Auch am Mi 30.12., Fr 01.01., Sa 02.01. – What is Folk Marathon? Folk Marathon is a five-day nonprofit grassroots gathering that brings together folk, traditional, and world musicians, dancers, and enthusiasts at the turn of the year. Each year, it takes place in a different European city—this time local non-profit organization for music …</description>
-      <pubDate>Tue, 29 Dec 2026 19:30:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>NAKED &amp; FAMOUS</title>
-      <link>https://club-voltaire.net/v/naked-famous</link>
-      <guid>https://club-voltaire.net/v/naked-famous</guid>
-      <description>Di, 29.12.2026 | 20:00 · Club Voltaire · Club Voltaire
-Happy songs of heartache and homesickness, from the heart to your soul, sometimes naked, always famous and definitely with a lot of emotion. Englischer Humor trifft auf schwäbische Zuverlässigkeit oder Mini auf Mercedes-Benz, Freddie Mercury an der Bar mit Paolo Conte, das Chiemgau liegt direkt …</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/11/nf_presse-2-small.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/11/nf_presse-2-small.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>Ensemble Transcendent zum Jahresausklang</title>
       <link>https://www.kulturnetz-tuebingen.de/event/ensemble-transcendent-zum-jahresausklang/</link>
@@ -44,6 +26,16 @@ Kabarett/Comedy, Theater/Kleinkunst, Reime, Tricks &amp; Comedy: Zickzack zum Ze
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/3/helgehomepageNEU-eb6cbecf.png" type="image/png" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/3/helgehomepageNEU-eb6cbecf.png" medium="image" type="image/png" />
       <pubDate>Wed, 30 Dec 2026 19:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Folkmarathon</title>
+      <link>https://www.epplehaus.de/event/folkmarathon/</link>
+      <guid>https://www.epplehaus.de/event/folkmarathon/</guid>
+      <description>Mi, 30.12.2026 | 20:00 · Epplehaus · Epplehaus · auch bei Club Voltaire
+Auch am Fr 01.01., Sa 02.01. – more infos coming soon</description>
+      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/11/logo_green.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/11/logo_green.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Gift. Eine Ehegeschichte</title>
@@ -257,6 +249,32 @@ Jun.-Prof. Dr. Riccarda Flemmer, Juniorprofessorin für Political Struggles in t
       <description>Di, 12.01.2027 | 18:15 · Hörsaal 25, Kupferbau, Hölderlinstr. 5, und Aufzeichnung · Uni Tübingen · Studium Generale
 Dr. Volker Weiß, Hamburg</description>
       <pubDate>Tue, 12 Jan 2027 18:15:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Von der Beobachtung des Himmels zur mathematischen Astronomie</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/von-der-beobachtung-des-himmels-zur-mathematischen-astronomie/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/von-der-beobachtung-des-himmels-zur-mathematischen-astronomie/</guid>
+      <description>Mi, 13.01.2027 | 10:15 · Schloss Hohentübingen, Burgsteige 11, Aufgang Uhrenturm, Raum 136 · Uni Tübingen
+Prof. Dr. Wiebke Meinhold, Universität Tübingen – Wissenschaft fragt danach, wie Dinge wirklich sind. Diese Frage beschäftigt Menschen nicht erst seit der Neuzeit, sondern nachweislich so lang wie menschliches Denken überliefert ist, d.h. seit Erfindung der Schrift um 3200 v. Chr. Im Zentrum steht d</description>
+      <pubDate>Wed, 13 Jan 2027 10:15:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Odesa</title>
+      <link>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/odesa/</link>
+      <guid>https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/odesa/</guid>
+      <description>Mi, 13.01.2027 | 18:15 · Hörsaal 25, Kupferbau, Hölderlinstr. 5 · Uni Tübingen · Studium Generale
+Olena Saikovska, Tübingen</description>
+      <pubDate>Wed, 13 Jan 2027 18:15:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Nikita Sipiagin ‘Idle Moments‘ Quartet</title>
+      <link>https://club-voltaire.net/v/nikita-sipiagin-idle-moments-quartet</link>
+      <guid>https://club-voltaire.net/v/nikita-sipiagin-idle-moments-quartet</guid>
+      <description>Mi, 13.01.2027 | 20:30 · Jazzclub im Club Voltaire · Club Voltaire
+Vier junge Musiker, frischer Wind aus drei Ländern und viele Ideen – das Quartett des US-Amerikaners Nikita Sipiagin hat sich im Umfeld des Jazzcampus Basel zusammengefunden. In ihrer Musik finden sich eigene und zeitgenössische Kompositionen, wichtig ist der Band aber auch ihre starke Verbindung …</description>
+      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/12/Idle-Moments-Quartet_1_.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/12/Idle-Moments-Quartet_1_.jpeg" medium="image" type="image/jpeg" />
+      <pubDate>Wed, 13 Jan 2027 20:30:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
