@@ -5,16 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:56:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:42:59 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Heisenberg</title>
-      <link>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</link>
-      <guid>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</guid>
-      <description>Do, 31.12.2026 | 18:00 · Zimmertheater im Löwen Tübingen · Zimmertheater
-Auch am Sa 09.01., Do 21.01., Fr 22.01., Do 25.02., Fr 26.02. … (8 Termine)</description>
-      <pubDate>Thu, 31 Dec 2026 18:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>Jakob Nacken &amp; Die Toyboys • Silvester special!</title>
       <link>https://sudhaus-tuebingen.de/programm/details/jakob-nacken-die-toyboys-silvester-special-2.html</link>
@@ -158,6 +150,14 @@ Musik/Konzert, Jazz: Album Release Konzert – Das neue Quartett des Tübinger B
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/1/2027_01_09_HF_RainerTempel_NewQuartet-7f8ee201.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/1/2027_01_09_HF_RainerTempel_NewQuartet-7f8ee201.jpg" medium="image" type="image/jpeg" />
       <pubDate>Sat, 09 Jan 2027 19:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Heisenberg</title>
+      <link>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</link>
+      <guid>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</guid>
+      <description>Sa, 09.01.2027 | 20:00 · Zimmertheater im Löwen Tübingen · Zimmertheater
+Auch am Do 21.01., Fr 22.01., Do 25.02., Fr 26.02., Sa 27.02. … (7 Termine)</description>
+      <pubDate>Sat, 09 Jan 2027 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>PUT THE FUNK OUT THERE</title>
