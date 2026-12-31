@@ -5,38 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:48:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:56:02 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Ensemble Transcendent zum Jahresausklang</title>
-      <link>https://www.kulturnetz-tuebingen.de/event/ensemble-transcendent-zum-jahresausklang/</link>
-      <guid>https://www.kulturnetz-tuebingen.de/event/ensemble-transcendent-zum-jahresausklang/</guid>
-      <description>Mi, 30.12.2026 | 17:00 · jakobuskirche · Kulturnetz Tübingen
-Wie jedes Jahr lädt das Ensemble Transcendent zu seinen traditionellen Kammermusikkonzerten in die Tübinger Jakobuskirche ein. Unter der Leitung der renommierten Tübinger Geigerin Julia Galic erklingen diesmal zwei herausragende Meisterwerke der romantischen Kammermusik: das Streichsextett Nr. 2 …</description>
-      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2022/08/white.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2022/08/white.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Wed, 30 Dec 2026 17:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Helge Thun</title>
-      <link>https://sudhaus-tuebingen.de/programm/details/helge-thun-5.html</link>
-      <guid>https://sudhaus-tuebingen.de/programm/details/helge-thun-5.html</guid>
-      <description>Mi, 30.12.2026 | 19:00 (Einlass) · Sudhaus Tübingen · Sudhaus Saal · Sudhaus
-Kabarett/Comedy, Theater/Kleinkunst, Reime, Tricks &amp; Comedy: Zickzack zum Zenit – Wenn es so etwas wie den Zehnkampf der Kleinkunst gäbe, dann wäre Helge Thun wahrscheinlich Olympiasieger, wenn nicht sogar Kreismeister. Als Zauberer hat er mehr Preise gewonnen als er zählen kann, als Dichter wurde e</description>
-      <enclosure url="https://sudhaus-tuebingen.de/assets/images/3/helgehomepageNEU-eb6cbecf.png" type="image/png" length="0" />
-      <media:content url="https://sudhaus-tuebingen.de/assets/images/3/helgehomepageNEU-eb6cbecf.png" medium="image" type="image/png" />
-      <pubDate>Wed, 30 Dec 2026 19:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Folkmarathon</title>
-      <link>https://www.epplehaus.de/event/folkmarathon/</link>
-      <guid>https://www.epplehaus.de/event/folkmarathon/</guid>
-      <description>Mi, 30.12.2026 | 20:00 · Epplehaus · Epplehaus · auch bei Club Voltaire
-Auch am Fr 01.01., Sa 02.01. – more infos coming soon</description>
-      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/11/logo_green.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/11/logo_green.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Wed, 30 Dec 2026 20:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>Heisenberg</title>
       <link>https://www.zimmertheater-tuebingen.de/vorstellungen-2/heisenberg-kostprobe-st-ckeinf-hrung-19-30-uhr-2589525</link>
@@ -54,6 +24,14 @@ Musik/Konzert, ImproKonzert: Das Impro-Konzert zum Jahreswechsel – Ein Konzert
       <enclosure url="https://sudhaus-tuebingen.de/assets/images/f/Toyboys2024Neu-8835f929.jpg" type="image/jpeg" length="0" />
       <media:content url="https://sudhaus-tuebingen.de/assets/images/f/Toyboys2024Neu-8835f929.jpg" medium="image" type="image/jpeg" />
       <pubDate>Thu, 31 Dec 2026 19:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Folkmarathon</title>
+      <link>https://www.epplehaus.de/event/folkmarathon/</link>
+      <guid>https://www.epplehaus.de/event/folkmarathon/</guid>
+      <description>Fr, 01.01.2027 | 20:00 · Epplehaus · Epplehaus
+Auch am Sa 02.01. – more infos coming soon</description>
+      <pubDate>Fri, 01 Jan 2027 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>NIX WIE RAUs &amp; HASA</title>
@@ -275,6 +253,44 @@ Vier junge Musiker, frischer Wind aus drei Ländern und viele Ideen – das Quar
       <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/12/Idle-Moments-Quartet_1_.jpeg" type="image/jpeg" length="0" />
       <media:content url="https://club-voltaire.net/wp-content/uploads/2026/12/Idle-Moments-Quartet_1_.jpeg" medium="image" type="image/jpeg" />
       <pubDate>Wed, 13 Jan 2027 20:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Die Undemokraten. Wie die Demokratische Partei Trump großmachte</title>
+      <link>https://www.kulturnetz-tuebingen.de/event/die-undemokraten-wie-die-demokratische-partei-trump-grossmachte/</link>
+      <guid>https://www.kulturnetz-tuebingen.de/event/die-undemokraten-wie-die-demokratische-partei-trump-grossmachte/</guid>
+      <description>Do, 14.01.2027 | 19:15 · Deutsch-Amerikanisches Institut (d.a.i.) · Kulturnetz Tübingen
+Buchvorstellung und Gespräch mit Jörg Wimalasena. Für Wimalasena ist klar: Die Demokraten inszenieren sich als progressiver Gegenentwurf zu Donald Trump. Dabei haben die Demokraten genau jene im Stich gelassen, die sie angeblich vor ihm schützen wollten. Während Millionen US-Amerikaner*innen ihr …</description>
+      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/wimalasena.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/wimalasena.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Thu, 14 Jan 2027 19:15:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>hakon</title>
+      <link>https://club-voltaire.net/v/hakon</link>
+      <guid>https://club-voltaire.net/v/hakon</guid>
+      <description>Do, 14.01.2027 | 19:30 · Club Voltaire · Club Voltaire
+hakon – Handgemachte Musik aus Tübingen Vielleicht kennt ihr hakon schon: Im „Nachbarskind“ in Lustnau spielt er regelmäßig seine eigenen Songs und bietet gleichzeitig anderen Künstler*innen eine Bühne. Auch beim Song Slam im Club Voltaire, bei gemeinsamen Konzerten mit seinem Mitbewohner und …</description>
+      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/11/Kopie-von-Kopie-von-Red-and-Gold-Retro-Bar-Opening-Flyer-21.png" type="image/png" length="0" />
+      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/11/Kopie-von-Kopie-von-Red-and-Gold-Retro-Bar-Opening-Flyer-21.png" medium="image" type="image/png" />
+      <pubDate>Thu, 14 Jan 2027 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Catarina oder Von der Schönheit, Faschisten zu töten</title>
+      <link>https://www.zimmertheater-tuebingen.de/event/catarina-oder-von-der-sch-nheit-faschisten-zu-t-ten-nachgespr-ch-mit-beatrix-von-pilgrim-in-anwesenheit-des-regisseurs-2589507</link>
+      <guid>https://www.zimmertheater-tuebingen.de/event/catarina-oder-von-der-sch-nheit-faschisten-zu-t-ten-nachgespr-ch-mit-beatrix-von-pilgrim-in-anwesenheit-des-regisseurs-2589507</guid>
+      <description>Do, 14.01.2027 | 19:30 · Zimmertheater im Löwen Tübingen · Zimmertheater · Nachgespräch
+Auch am Fr 15.01., So 17.01., Do 28.01., Fr 29.01., Sa 13.02. … (11 Termine)</description>
+      <pubDate>Thu, 14 Jan 2027 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Schnupperprobe Jakobus-Chor 14.1.2027</title>
+      <link>https://www.kulturnetz-tuebingen.de/event/schnupperprobe-jakobus-chor-14-1-2027/</link>
+      <guid>https://www.kulturnetz-tuebingen.de/event/schnupperprobe-jakobus-chor-14-1-2027/</guid>
+      <description>Do, 14.01.2027 | 19:45 · Scheuer gegenüber Jakobuskirche · Kulturnetz Tübingen
+„Schnupperprobe“ des Jakobus-Chores für Neueinsteigende „Gemeinsam singen macht glücklich!“ Im Jakobus-Chor werden Werke aus verschiedenen Epochen und unterschiedlicher Stilrichtungen unter der Leitung von Georgia Penz musiziert. Die Proben finden donnerstags in der Regel 14-täglich statt. …</description>
+      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/Jakobus-Chor-Schnupperprobe-ohne-Datum.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/Jakobus-Chor-Schnupperprobe-ohne-Datum.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Thu, 14 Jan 2027 19:45:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
