@@ -5,18 +5,8 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:42:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:10:17 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Jakob Nacken &amp; Die Toyboys • Silvester special!</title>
-      <link>https://sudhaus-tuebingen.de/programm/details/jakob-nacken-die-toyboys-silvester-special-2.html</link>
-      <guid>https://sudhaus-tuebingen.de/programm/details/jakob-nacken-die-toyboys-silvester-special-2.html</guid>
-      <description>Do, 31.12.2026 | 19:00 (Einlass) · Sudhaus Tübingen · Sudhaus Saal · Sudhaus
-Musik/Konzert, ImproKonzert: Das Impro-Konzert zum Jahreswechsel – Ein Konzert, bei dem vorher keiner weiß, was passiert. Auch nicht die Band selbst. Das bieten nur „Jakob Nacken &amp; Die Toyboys“. Lasst euch überraschen von einem Jahresausklang der besonderen Art, bei dem vielleicht auch …</description>
-      <enclosure url="https://sudhaus-tuebingen.de/assets/images/f/Toyboys2024Neu-8835f929.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://sudhaus-tuebingen.de/assets/images/f/Toyboys2024Neu-8835f929.jpg" medium="image" type="image/jpeg" />
-      <pubDate>Thu, 31 Dec 2026 19:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>Folkmarathon</title>
       <link>https://www.epplehaus.de/event/folkmarathon/</link>
@@ -291,6 +281,43 @@ Auch am Fr 15.01., So 17.01., Do 28.01., Fr 29.01., Sa 13.02. … (11 Termine)</
       <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/Jakobus-Chor-Schnupperprobe-ohne-Datum.jpg" type="image/jpeg" length="0" />
       <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/Jakobus-Chor-Schnupperprobe-ohne-Datum.jpg" medium="image" type="image/jpeg" />
       <pubDate>Thu, 14 Jan 2027 19:45:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Vorlesezeit für Kinder auf Englisch – Reading Time For Kids in English</title>
+      <link>https://www.kulturnetz-tuebingen.de/event/vorlesezeit-fuer-kinder-auf-englisch-reading-time-for-kids-in-english/</link>
+      <guid>https://www.kulturnetz-tuebingen.de/event/vorlesezeit-fuer-kinder-auf-englisch-reading-time-for-kids-in-english/</guid>
+      <description>Fr, 15.01.2027 | 15:00 · Stadtbücherei Tübingen · Kulturnetz Tübingen
+Geschichten auf Englisch für Kinder ab 4 Jahren. Stories in English for children aged 4. Das LESE-HAUS, eine Initiative der Stadtbücherei, hat das Ziel, Kindern von klein auf die Freude am Lesen zu vermitteln. Einmal im Monat liest Muttersprachlerin Jessica Strain Geschichten auf Englisch für …</description>
+      <enclosure url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/Nesel_Englisch_c_Stadtbuecherei-Tuebingen.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.kulturnetz-tuebingen.de/wp-content/uploads/2026/12/Nesel_Englisch_c_Stadtbuecherei-Tuebingen.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Fri, 15 Jan 2027 15:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Berta Epple</title>
+      <link>https://sudhaus-tuebingen.de/programm/details/berta-epple.html</link>
+      <guid>https://sudhaus-tuebingen.de/programm/details/berta-epple.html</guid>
+      <description>Fr, 15.01.2027 | 19:00 (Einlass) · Sudhaus Tübingen · Sudhaus Saal · Sudhaus
+Kabarett/Comedy, Musikkabarett: „Klar Schiff!“ – Drei Leichtmatrosen auf Landgang BERTA EPPLE, der beliebte musikalische Ausflugsdampfer, hat Schlagseite. Nach all den Jahren auf Tour gehen sich die drei Freunde zunehmend auf die Nerven. Schließlich kentert die …</description>
+      <enclosure url="https://sudhaus-tuebingen.de/assets/images/f/2027-01-15_HF_BertaEpple-61880c45.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://sudhaus-tuebingen.de/assets/images/f/2027-01-15_HF_BertaEpple-61880c45.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Fri, 15 Jan 2027 19:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Offener Tresen zum Ract!festival-Saisonstart</title>
+      <link>https://club-voltaire.net/v/offener-tresen-zum-ractfestival-saisonstart</link>
+      <guid>https://club-voltaire.net/v/offener-tresen-zum-ractfestival-saisonstart</guid>
+      <description>Fr, 15.01.2027 | 20:00 · Club Voltaire · Club Voltaire
+Das Ract!-Team lädt ein: Auf dem Weg zum nächsten Ract!festival am 11./12. Juni 2027 gibt es im Club coole Drinks am Tresen, heiße Beats von DJs Sally Brown (Ska, Rocksteady &amp; Reggae) und Red Ford (R&amp;B, Blues, Soul &amp; Garagebeat) und gute Gespräche. Eintritt frei.</description>
+      <enclosure url="https://club-voltaire.net/wp-content/uploads/2026/12/R_Gelb-e1797199743309.png" type="image/png" length="0" />
+      <media:content url="https://club-voltaire.net/wp-content/uploads/2026/12/R_Gelb-e1797199743309.png" medium="image" type="image/png" />
+      <pubDate>Fri, 15 Jan 2027 20:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Psy-Grooves IV – Soli für Nepal</title>
+      <link>https://www.epplehaus.de/event/goa-psy-party-soli-fuer-nepal-3/</link>
+      <guid>https://www.epplehaus.de/event/goa-psy-party-soli-fuer-nepal-3/</guid>
+      <description>Fr, 15.01.2027 | 22:00 · Epplehaus · Epplehaus</description>
+      <pubDate>Fri, 15 Jan 2027 22:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
