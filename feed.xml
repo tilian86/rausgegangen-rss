@@ -5,15 +5,15 @@
     <link>https://www.tuebinger-kalender.de/</link>
     <description>Veranstaltungen in Tübingen – Tübinger Kalender (Kulturnetz), Epplehaus, Club Voltaire, Sudhaus, Zimmertheater, Universität und Stadt</description>
     <language>de</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:57:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:05:09 +0000</lastBuildDate>
     <atom:link href="https://tilian86.github.io/rausgegangen-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Folkmarathon</title>
       <link>https://www.epplehaus.de/event/folkmarathon/</link>
       <guid>https://www.epplehaus.de/event/folkmarathon/</guid>
-      <description>Fr, 01.01.2027 | 20:00 · Epplehaus · Epplehaus
-Auch am Sa 02.01. – more infos coming soon</description>
-      <pubDate>Fri, 01 Jan 2027 20:00:00 +0100</pubDate>
+      <description>Sa, 02.01.2027 | 20:00 · Epplehaus · Epplehaus
+more infos coming soon</description>
+      <pubDate>Sat, 02 Jan 2027 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>NIX WIE RAUs &amp; HASA</title>
@@ -318,6 +318,24 @@ Das Ract!-Team lädt ein: Auf dem Weg zum nächsten Ract!festival am 11./12. Jun
       <guid>https://www.epplehaus.de/event/goa-psy-party-soli-fuer-nepal-3/</guid>
       <description>Fr, 15.01.2027 | 22:00 · Epplehaus · Epplehaus</description>
       <pubDate>Fri, 15 Jan 2027 22:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Toni und Max Uthoff</title>
+      <link>https://sudhaus-tuebingen.de/programm/details/toni-und-max-uthoff.html</link>
+      <guid>https://sudhaus-tuebingen.de/programm/details/toni-und-max-uthoff.html</guid>
+      <description>Sa, 16.01.2027 | 19:00 (Einlass) · Sudhaus Tübingen · Sudhaus Saal · Sudhaus
+Kabarett/Comedy: „Einer zuviel“ – 40 Jahre Unterschied. Gen X und Gen Z. Lebenserfahrung oder eher weniger. In „Einer zuviel“ wagen Toni und Max Uthoff ein ungewöhnliches Experiment: In einem geschlossenen Raum treten zwei Zyniker unterschiedlicher …</description>
+      <enclosure url="https://sudhaus-tuebingen.de/assets/images/e/2027-01-16_HF_ToniMaxUthoff-f6d23c33.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://sudhaus-tuebingen.de/assets/images/e/2027-01-16_HF_ToniMaxUthoff-f6d23c33.jpg" medium="image" type="image/jpeg" />
+      <pubDate>Sat, 16 Jan 2027 19:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Haddox Releaseparty</title>
+      <link>https://www.epplehaus.de/event/haddox-releaseparty/</link>
+      <guid>https://www.epplehaus.de/event/haddox-releaseparty/</guid>
+      <description>Sa, 16.01.2027 | 20:00 · Epplehaus · Epplehaus
+HADDOX feiert Album-Release – und ihr seid dabei! 🔥 📅 16.01.2027 📍 Epplehaus, Tübingen Insta @Haddox Mit am Start: GLAD WE MET &amp; ZAMP 💥 Drei Bands, ein Abend und jede Menge Energie! LET’S MAKE SOME NOISE! 🤘</description>
+      <pubDate>Sat, 16 Jan 2027 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Fasnetsumzug durch die Altstadt</title>
